@@ -1,0 +1,6 @@
+org.springframework.context.ApplicationContextInitializer=\
+dev.nexora.accounts.infrastructure.config.RequiredEnvironmentVariables
+
+org.springframework.boot.diagnostics.FailureAnalyzer=\
+dev.nexora.accounts.infrastructure.config.MissingEnvironmentVariableFailureAnalyzer,\
+dev.nexora.accounts.infrastructure.config.BlankEnvironmentVariableFailureAnalyzer
