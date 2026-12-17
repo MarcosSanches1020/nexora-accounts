@@ -8,7 +8,7 @@ import org.testcontainers.utility.DockerImageName;
 
 /** Mesma imagem do docker-compose do hub: o teste roda contra o banco que a aplicacao usa. */
 @TestConfiguration(proxyBeanMethods = false)
-class TestcontainersConfiguration {
+public class TestcontainersConfiguration {
 
     static final DockerImageName POSTGRES_IMAGE = DockerImageName.parse("postgres:18-alpine");
 
